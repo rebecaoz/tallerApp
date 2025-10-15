@@ -1,0 +1,23 @@
+{
+  "name": "domain",
+  "version": "1.0.0",
+  "description": "Capa de dominio del taller de costura - DDD, Clean Architecture",
+  "main": "dist/index.ts",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:watch": "vitest --watch",
+    "build": "tsc",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": ["ddd", "clean-architecture", "typescript", "domain"],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.7.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3",
+    "vitest": "^3.2.4"
+  }
+}
